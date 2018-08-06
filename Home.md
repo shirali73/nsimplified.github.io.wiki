@@ -26,7 +26,8 @@ We support clients seeking competetive skilled temporary/permanent personnel.
 
 
 
-Contact Us: 
+
+## Contact Us: 
 
 Main Office
 43094 Candlewick Square
@@ -37,6 +38,6 @@ Phone: 703 669 4120
 
 Follow us: twitter/FB/Linkedin (symbols) 
 
-Inquiry: Sales@nsimplified.com
+Inquiry: vkamath@nsimplified.com
 
-Career:
+## Career:
